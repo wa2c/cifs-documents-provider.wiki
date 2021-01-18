@@ -1,1 +1,40 @@
-Welcome to the cifs-documents-provider wiki!
+# CIFS Documents Provider
+
+## Site Summary
+
+This Wiki is a site that explains the Android application **CIFS Documents Provider**.
+
+## App Summary
+
+**CIFS Documents Provider** is an Android app to provide access to shared folder by SMB/CIFS.
+
+## Feature
+
+* Allows access to Windows shared folders. (SMB2,SMB3)
+* Provides access to Windows shared folders via the Storage Access Framework (SAF).
+* Read, write, and directory access in shared folders from external applications by using SAF.
+* Multiple connection settings can be saved.
+
+##  Other Information
+
+  * Developer: wa2c
+  * Requirements: Android 8.0 and over
+  * Release Date: 2021-01-11
+
+## Manual
+
+  * [Manual](Manual-ja)
+
+## Site
+
+  * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
+  * [Source Code (GitHub)](https://github.com/wa2c/cifs-documents-provider)
+  * [APK Files](https://www.wa2c.com/android/medoly/apk/CIFSDocumentsProvider/)
+
+## Privacy Policy
+
+  * [Privacy Policy](Privacy-Policy-ja)
+
+## History
+
+  * [History](History)
