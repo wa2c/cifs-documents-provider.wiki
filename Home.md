@@ -4,6 +4,10 @@
 
 This Wiki is a site that explains the Android application **CIFS Documents Provider**.
 
+  * [Manual](Manual-ja): How to use of app.
+  * [History](History): Change history of app.
+  * [Privacy Policy](Privacy-Policy-ja): Privacy policy of app.
+
 ## App Summary
 
 **CIFS Documents Provider** is an Android app to provide access to shared folder by SMB/CIFS.
@@ -22,20 +26,8 @@ This Wiki is a site that explains the Android application **CIFS Documents Provi
   * Requirements: Android 8.0 and over
   * Release Date: 2021-01-11
 
-## Manual
-
-  * [Manual](Manual-ja)
-
 ## Site
 
   * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
   * [Source Code (GitHub)](https://github.com/wa2c/cifs-documents-provider)
   * [APK Files](https://www.wa2c.com/android/medoly/apk/CIFSDocumentsProvider/)
-
-## Privacy Policy
-
-  * [Privacy Policy](Privacy-Policy-ja)
-
-## History
-
-  * [History](History)
