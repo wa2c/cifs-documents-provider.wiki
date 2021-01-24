@@ -10,8 +10,8 @@
 
 ### メイン画面
 
-<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/images/screen_main_1.png" width="200px" />
+<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/locale/ja/images/screen_main_1.png" width="200px" />
 
 ### 編集画面
 
-<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/images/screen_edit_1.png" width="200px" />
+<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/locale/ja/images/screen_edit_1.png" width="200px" />
