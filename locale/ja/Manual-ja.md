@@ -1,4 +1,4 @@
-# マニュアル [WIP]
+# マニュアル
 
 ## 画面構成
 
@@ -128,15 +128,38 @@ CIFS Documents Providerは大きく次の2つの機能を持っています。
 2. メニューのプロバイダから「CIFS Documents Provider」を選択します。
 3. 目的のファイル・フォルダを選択します。
 
-以上で、外部アプリから該当のファイル・フォルダにアクセスすることができるようになります。
+この操作により、外部アプリから該当のファイル・フォルダにアクセスすることができるようになります。
+
+<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/locale/ja/images/screen_provider_1.png" width="200px" />
 
 ### 共有フォルダ内のファイル共有手順
 
 共有フォルダ内のファイル共有手順は次のようになります。
 
 1. メイン画面で共有ボタンを押し、ファイルピッカーを開きます。
-2. 登録済みの共有フォルダ内から目的のファイルを選択します。
+2. 登録済みの共有フォルダ内から目的のファイルを選択します。(複数選択可)
 3. 共有先アプリの選択画面が表示されるので、目的のアプリを選択します。
+
+この操作により、目的のアプリに選択したファイルを共有できます。
 
 **[注意]**
 * 登録済みの共有フォルダ以外からファイルを選択しても無効となります。
+
+<!-- Original text
+
+1. Launch the app.
+2. Push add button.
+3. Input the connection information for the target server andshared folder, and save it.
+4. Launch the picker from an app that uses SAF, and select CIFS Documents Provider.
+5. Select a file or directory in the shared folder.
+6. After that, the external app can access the selected file or directory.
+
+
+1. アプリを起動します。
+2. 追加ボタンを押します。
+3. 対象のサーバーおよび共有フォルダの接続情報を入力し、保存します。
+4. SAFを利用する外部アプリからピッカーを起動し、CIFS Documents Providerを選択します。
+5. 共有フォルダのファイルまたはディレクトリを選択します。
+6. 以上の操作で、外部アプリから選択したファイルを選択したファイルにアクセス。
+
+-->
