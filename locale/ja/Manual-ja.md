@@ -142,3 +142,22 @@ CIFS Documents Providerは大きく次の2つの機能を持っています。
 
 **[注意]**
 * 登録済みの共有フォルダ以外からファイルを選択しても無効となります。
+
+<!-- Original text
+
+1. Launch the app.
+2. Push add button.
+3. Input the connection information for the target server andshared folder, and save it.
+4. Launch the picker from an app that uses SAF, and select CIFS Documents Provider.
+5. Select a file or directory in the shared folder.
+6. After that, the external app can access the selected file or directory.
+
+
+1. アプリを起動します。
+2. 追加ボタンを押します。
+3. 対象のサーバーおよび共有フォルダの接続情報を入力し、保存します。
+4. SAFを利用する外部アプリからピッカーを起動し、CIFS Documents Providerを選択します。
+5. 共有フォルダのファイルまたはディレクトリを選択します。
+6. 以上の操作で、外部アプリから選択したファイルを選択したファイルにアクセス。
+
+-->
