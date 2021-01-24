@@ -1,4 +1,4 @@
-# CIFS Documents Provider
+# CIFS Documents Provider <img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/images/ic_launcher-playstore.png" width="200px" align="right" />
 
 ## Site Summary
 
