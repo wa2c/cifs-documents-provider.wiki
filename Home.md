@@ -4,9 +4,14 @@
 
 This Wiki is a site that explains the Android application **CIFS Documents Provider**.
 
-  * [Manual](Manual-ja): How to use of app.
-  * [History](History): Change history of app.
-  * [Privacy Policy](Privacy-Policy-ja): Privacy policy of app.
+### Contents
+
+  * **[Manual](Manual-ja)**  
+    How to use of app.
+  * **[History](History)**  
+    Change history of app.
+  * **[Privacy Policy](Privacy-Policy-ja)**  
+    Privacy policy of app.
 
 ## App Summary
 
