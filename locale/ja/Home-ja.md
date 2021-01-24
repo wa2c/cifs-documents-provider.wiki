@@ -1,12 +1,13 @@
-# CIFS Documents Provider 
+# CIFS Documents Provider <img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/images/ic_launcher-playstore.png" width="200px" align="right" />
 
 ## サイト概要
 
 このWikiは、Androidアプリケーション**CIFS Documents Provider**について説明するサイトです。
+以下のページで構成されています。
 
-  * [マニュアル](Manual-ja)
-  * [プライバシーポリシー](Privacy-Policy-ja)
-  * [更新履歴](History-ja)
+  * [マニュアル](Manual-ja): アプリの説明を記載しています。
+  * [プライバシーポリシー](Privacy-Policy-ja): アプリのプライバシーポリシーを記載しています。
+  * [更新履歴](History-ja): アプリの更新履歴を記載しています、
 
 ## アプリ概要
 
