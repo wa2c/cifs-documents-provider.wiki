@@ -3,7 +3,6 @@
 ## サイト概要
 
 このWikiは、Androidアプリケーション**CIFS Documents Provider**について説明するサイトです。
-以下のページで構成されています。
 
 ### 目次
 
