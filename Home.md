@@ -13,6 +13,7 @@ This Wiki is a site that explains the Android application **CIFS Documents Provi
 * Allows access to Windows shared folders. (SMB2,SMB3)
 * Provides access to Windows shared folders via the Storage Access Framework (SAF).
 * Read, write, and directory access in shared folders from external applications by using SAF.
+* File sharing from shared folder.
 * Multiple connection settings can be saved.
 
 ##  Other Information
