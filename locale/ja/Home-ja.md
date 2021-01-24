@@ -1,9 +1,12 @@
-# CIFS Documents Provider <img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/images/ic_launcher-playstore.png" width="200px" align="right" />
-
+# CIFS Documents Provider 
 
 ## サイト概要
 
 このWikiは、Androidアプリケーション**CIFS Documents Provider**について説明するサイトです。
+
+  * [マニュアル](Manual-ja)
+  * [プライバシーポリシー](Privacy-Policy-ja)
+  * [更新履歴](History-ja)
 
 ## アプリ概要
 
@@ -23,20 +26,9 @@
 * 動作要件: Android 8.0 以降
 * 公開日: 2021-01-11
 
-## マニュアル
-
-  * [マニュアル](Manual-ja)
-
 ## 公開先
 
   * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
   * [ソースコード (GitHub)](https://github.com/wa2c/cifs-documents-provider)
   * [APKファイル](https://www.wa2c.com/android/medoly/apk/CIFSDocumentsProvider/)
 
-## プライバシーポリシー
-
-  * [プライバシーポリシー](Privacy-Policy-ja)
-
-## 更新履歴
-
-  * [更新履歴](History-ja)
