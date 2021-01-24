@@ -130,6 +130,8 @@ CIFS Documents Providerは大きく次の2つの機能を持っています。
 
 以上で、外部アプリから該当のファイル・フォルダにアクセスすることができるようになります。
 
+<img src="https://raw.githubusercontent.com/wiki/wa2c/cifs-documents-provider/locale/ja/images/screen_provider_1.png" width="200px" />
+
 ### 共有フォルダ内のファイル共有手順
 
 共有フォルダ内のファイル共有手順は次のようになります。
