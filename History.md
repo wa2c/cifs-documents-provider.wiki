@@ -1,5 +1,16 @@
 # History
 
+2021-04-07 Ver. 1.2.0
+
+  * Suport PORT changing
+  * Add Distributed File System option
+  * Add indicator
+  * Support light/dark theme
+  * Fix file moving (by YanceyChiew)
+  * Fix connection check
+  * Fix some bugs
+  * Update libraries
+
 2021-01-24 Ver. 1.1.0
 
   * Add file sharing function
