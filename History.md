@@ -1,5 +1,10 @@
 # History
 
+2021-08-13 Ver. 1.2.1
+
+  * Remove google services
+  * Update libraries
+
 2021-04-07 Ver. 1.2.0
 
   * Suport PORT changing
