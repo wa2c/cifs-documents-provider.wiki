@@ -1,5 +1,13 @@
 # History
 
+2021-08-31 Ver. 1.3.0
+
+  * Support drag & drop sorting on main screen
+  * Change add button to floating on main screen
+  * Add host select screen
+  * Add folder select screen
+  * Support autofill user & password
+
 2021-08-13 Ver. 1.2.1
 
   * Remove google services
