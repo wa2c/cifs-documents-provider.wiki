@@ -31,8 +31,16 @@ This Wiki is a site that explains the Android application **CIFS Documents Provi
   * Requirements: Android 8.0 and over
   * Release Date: 2021-01-11
 
-## Site
+## App Store
 
-  * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
-  * [Source Code (GitHub)](https://github.com/wa2c/cifs-documents-provider)
-  * [APK Files](https://www.wa2c.com/android/medoly/apk/CIFSDocumentsProvider/)
+* [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
+* [F-Droid](https://f-droid.org/packages/com.wa2c.android.cifsdocumentsprovider/)
+* [Amazon Appstore](https://www.amazon.com/gp/product/B09D4264PB) 
+
+## Download
+
+* [APK](https://www.wa2c.com/android/apk/CIFSDocumentsProvider/)
+
+## Source Code
+
+* [GitHub](https://github.com/wa2c/cifs-documents-provider)
