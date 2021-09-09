@@ -27,13 +27,21 @@
 
 ## その他情報
 
-* 開発者: wa2c
+* 開発者: [wa2c](https://github.com/wa2c)
 * 動作要件: Android 8.0 以降
 * 公開日: 2021-01-11
 
-## 公開先
+## アプリストア
 
-  * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
-  * [ソースコード (GitHub)](https://github.com/wa2c/cifs-documents-provider)
-  * [APKファイル](https://www.wa2c.com/android/medoly/apk/CIFSDocumentsProvider/)
+* [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.cifsdocumentsprovider)
+* [F-Droid](https://f-droid.org/packages/com.wa2c.android.cifsdocumentsprovider/)
+* [Amazon Appstore](https://www.amazon.com/gp/product/B09D4264PB) 
+
+## ダウンロード
+
+* [APK](https://www.wa2c.com/android/apk/CIFSDocumentsProvider/)
+
+## ソースコード
+
+* [GitHub](https://github.com/wa2c/cifs-documents-provider)
 
