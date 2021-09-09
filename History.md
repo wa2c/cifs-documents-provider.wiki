@@ -1,5 +1,8 @@
 # History
 
+2021-09-09 Ver. 1.3.1
+  * Fixed an issue on files and folders contained "#"
+
 2021-08-31 Ver. 1.3.0
 
   * Support drag & drop sorting on main screen
