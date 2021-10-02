@@ -1,5 +1,10 @@
 # History
 
+2021-10-02 Ver. 1.3.2
+  * Change URL to be selectable
+  * Fix some button colors
+  * Remove unnecessary libraries
+
 2021-09-09 Ver. 1.3.1
   * Fixed an issue on files and folders contained "#"
 
