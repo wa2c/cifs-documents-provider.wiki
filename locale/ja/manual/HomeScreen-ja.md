@@ -16,13 +16,13 @@
 <table>
   <thead>
     <tr>
-      <th>項目</th>
+      <th width="20%">項目</th>
       <th>画像</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody align="left">
     <tr>
-      <th>シェアボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_share.png" height="48" /></th>
+      <th>シェアボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_share.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -31,15 +31,15 @@
       </td>
     </tr>
     <tr>
-      <th>設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_settings.png" height="48" /></th>
+      <th>設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_settings.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
-      タップすると、<a href="SettingsScreen.md">設定画面</a>を開きます。
+      タップすると、<a href="SettingsScreen-ja">設定画面</a>を開きます。
       </td>
     </tr>
     <tr>
-      <th>接続情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_item.png" height="48" /></th>
+      <th>接続情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_item.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -49,16 +49,16 @@
         <li>ストレージ種別</li>
         <li>接続先ストレージURI</li>
       </ul>
-      タップすると、対象の接続情報の<a href="EditScreen">編集画面</a>を開きます。<br />
+      タップすると、対象の接続情報の<a href="EditScreen-ja">編集画面</a>を開きます。<br />
       項目をドラッグすると、一覧の表示順序を入れ替えます。
       </td>
     </tr>
     <tr>
-      <th>追加ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_add.png" height="48" /></th>
+      <th>追加ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_add.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
-      タップすると、<a href="HostScreen">ホスト検索画面</a>を開きます。
+      タップすると、<a href="HostScreen-ja">ホスト検索画面</a>を開きます。
       </td>
     </tr>
   </tbody>
@@ -68,6 +68,6 @@
 
 | アクション | 動作 |
 |------------|------|
-| 初期表示 | 保存済みの接続情報を読込んで一覧表示します。 |
+| 初期表示 | 保存済みの接続情報を一覧に反映して画面を表示します。 |
 | 画面戻り表示 | 保存済みの接続情報を読込んで一覧表示します。 |
 | バックキー | アプリを終了します。 |

@@ -17,13 +17,13 @@
 <table>
   <thead>
     <tr>
-      <th>項目</th>
+      <th width="20%">項目</th>
       <th>画像</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody align="left">
     <tr>
-      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_back.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -31,7 +31,7 @@
       </td>
     </tr>
     <tr>
-      <th>リロードボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_reload.png" height="48" /></th>
+      <th>リロードボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_reload.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -40,16 +40,16 @@
       </td>
     </tr>
     <tr>
-      <th>上位ディレクトリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_item_up.png" height="48" /></th>
+      <th>上位ディレクトリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_item_up.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
       タップすると、選択フォルダの上位フォルダを選択して内容を読込みます。<br />
-      ルート以外の場合に表示します。
+      選択フォルダがルート以外の場合に表示します。
       </td>
     </tr>
     <tr>
-      <th>フォルダ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_item.png" height="48" /></th>
+      <th>フォルダ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_item.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -58,7 +58,7 @@
       </td>
     </tr>
     <tr>
-      <th>ストレージURI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_uri.png" height="48" /></th>
+      <th>ストレージURI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_uri.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -67,7 +67,7 @@
       </td>
     </tr>
     <tr>
-      <th>設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_set.png" height="48" /></th>
+      <th>設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_folder_1_set.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -81,5 +81,5 @@
 
 | アクション | 動作 |
 |------------|------|
-| 初期表示 | 遷移元の<a href="EditScreen-ja">編集画面</a>で設定したフォルダを読込み、一覧に表示します。 |
+| 初期表示 | 遷移元の<a href="EditScreen-ja">編集画面</a>で設定したフォルダ一覧に反映し、画面を表示します。 |
 | バックキー | 選択フォルダの上位フォルダを選択して内容を読込みます。ルートの場合は遷移元の画面に戻ります。 |

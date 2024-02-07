@@ -15,13 +15,13 @@
 <table>
   <thead>
     <tr>
-      <th>項目</th>
+      <th width="20%">項目</th>
       <th>画像</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody align="left">
     <tr>
-      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_back.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -29,7 +29,7 @@
       </td>
     </tr>
     <tr>
-      <th>テーマ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_theme.png" height="48" /></th>
+      <th>テーマ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_theme.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -48,7 +48,7 @@
       </td>
     </tr>
     <tr>
-      <th>言語</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_language.png" height="48" /></th>
+      <th>言語</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_language.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -59,7 +59,7 @@
       </td>
     </tr>
     <tr>
-      <th>言語開けるファイル上限</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_file_open_limit.png" height="48" /></th>
+      <th>言語開けるファイル上限</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_file_open_limit.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -68,7 +68,7 @@
       </td>
     </tr>
     <tr>
-      <th>ファイル利用時に通知を表示</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_notification.png" height="48" /></th>
+      <th>ファイル利用時に通知を表示</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_notification.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -77,7 +77,7 @@
       </td>
     </tr>
     <tr>
-      <th>ローカルストレージとして使う</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_local_storage.png" height="48" /></th>
+      <th>ローカルストレージとして使う</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_local_storage.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -87,7 +87,7 @@
       </td>
     </tr>
     <tr>
-      <th>ライブラリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_libraries.png" height="48" /></th>
+      <th>ライブラリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_libraries.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -95,7 +95,7 @@
       </td>
     </tr>
     <tr>
-      <th>貢献者</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" height="48" /></th>
+      <th>貢献者</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -103,7 +103,7 @@
       </td>
     </tr>
     <tr>
-      <th>アプリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" height="48" /></th>
+      <th>アプリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -117,5 +117,5 @@
 
 | アクション | 動作 |
 |------------|------|
-| 初期表示 | 現在の設定値を画面に反映して表示します。 |
+| 初期表示 | 現在の設定値を反映して画面を表示します。 |
 | バックキー | 遷移元の画面に戻ります。 |

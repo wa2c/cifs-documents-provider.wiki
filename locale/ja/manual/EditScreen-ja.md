@@ -16,13 +16,13 @@
 <table>
   <thead>
     <tr>
-      <th>項目</th>
+      <th width="20%">項目</th>
       <th>画像</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody align="left">
     <tr>
-      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_back.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -32,23 +32,25 @@
       </td>
     </tr>
     <tr>
-      <th>接続チェックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check.png" height="48" /></th>
+      <th>接続チェックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
       タップすると、現在入力中の設定に対してストレージの接続チェックを行います。チェックの結果、ポップアップメッセージを表示してアイコンを変更します。<br />
       チェック結果の内容は次の通りになります。
-      <table>
-        <tr><td><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_success.png" height="32" /></td><td>接続に成功しました。ストレージは利用可能です。</td></tr>
-        <tr><td><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_warning.png" height="32" /></td><td>接続に成功しましたが、一部設定に問題があります。(指定のフォルダが存在しない、等)</td></tr>
-        <tr><td><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_error.png" height="32" /></td><td>接続に失敗しました。設定を見直すか、ネットワークを確認してください。</td></tr>
-        </tr>
-      </table>
-      接続に影響のある設定値を変更した場合、アイコンをリセットします。
+      <dl>
+      <dt><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_success.png" width="32" /> 成功</dt>
+      <dd>接続に成功しました。ストレージは利用可能です。</dd>
+      <dt><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_warning.png" width="32" /> 警告</dt>
+      <dd>接続に成功しましたが、一部設定に問題があります。(指定のフォルダが存在しない、等)</dd>
+      <dt><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_check_error.png" width="32" /> 失敗</dt>
+      <dd>接続に失敗しました。設定を見直すか、ネットワークを確認してください。</dd>
+      </dl>
+      接続に影響のある設定値を変更した場合、アイコンの表示をリセットします。
       </td>
     </tr>
     <tr>
-      <th>削除ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_delete.png" height="48" /></th>
+      <th>削除ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_delete.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -57,7 +59,7 @@
       </td>
     </tr>
     <tr>
-      <th>ID</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_id.png" height="48" /></th>
+      <th>ID</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_id.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -67,7 +69,7 @@
       </td>
     </tr>
     <tr>
-      <th>名称</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_name.png" height="48" /></th>
+      <th>名称</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_name.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -76,7 +78,7 @@
       </td>
     </tr>
     <tr>
-      <th>ストレージ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_storage.png" height="48" /></th>
+      <th>ストレージ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_storage.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -85,7 +87,7 @@
       </td>
     </tr>
     <tr>
-      <th>ドメイン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_domain.png" height="48" /></th>
+      <th>ドメイン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_domain.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -94,7 +96,7 @@
       </td>
     </tr>
     <tr>
-      <th>ホスト</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_host.png" height="48" /></th>
+      <th>ホスト</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_host.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -102,7 +104,7 @@
       </td>
     </tr>
     <tr>
-      <th>ホスト検索ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_host_button.png" height="48" /></th>
+      <th>ホスト検索ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_host_button.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -110,7 +112,7 @@
       </td>
     </tr>
     <tr>
-      <th>ポート</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_port.png" height="48" /></th>
+      <th>ポート</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_port.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -119,7 +121,7 @@
       </td>
     </tr>
     <tr>
-      <th>DFS(Distributed File System)利用</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_dfs.png" height="48" /></th>
+      <th>DFS(Distributed File System)利用</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_dfs.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -129,7 +131,7 @@
       </td>
     </tr>
     <tr>
-      <th>ユーザー名</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_user.png" height="48" /></th>
+      <th>ユーザー名</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_user.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -138,7 +140,7 @@
       </td>
     </tr>
     <tr>
-      <th>パスワード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_password.png" height="48" /></th>
+      <th>パスワード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_password.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -147,7 +149,7 @@
       </td>
     </tr>
     <tr>
-      <th>匿名</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_anonymous.png" height="48" /></th>
+      <th>匿名</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_anonymous.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -156,7 +158,7 @@
       </td>
     </tr>
     <tr>
-      <th>アクティブモード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_ftp_active.png" height="48" /></th>
+      <th>アクティブモード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_ftp_active.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -166,7 +168,7 @@
       </td>
     </tr>
     <tr>
-      <th>文字コード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_encoding.png" height="48" /></th>
+      <th>文字コード</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_ftp_encoding.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -176,7 +178,7 @@
       </td>
     </tr>
     <tr>
-      <th>フォルダ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_folder.png" height="48" /></th>
+      <th>フォルダ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_folder.png"  width="360"/></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -185,7 +187,7 @@
       </td>
     </tr>
     <tr>
-      <th>フォルダ選択ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_folder_button.png" height="48" /></th>
+      <th>フォルダ選択ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_folder_button.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -195,7 +197,7 @@
       </td>
     </tr>
     <tr>
-      <th>安全なデータ転送</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_safe.png" height="48" /></th>
+      <th>安全なデータ転送</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_safe.png"  width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -206,7 +208,7 @@
       </td>
     </tr>
     <tr>
-      <th>読込み専用</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_readonly.png" height="48" /></th>
+      <th>読込み専用</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_readonly.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -215,7 +217,7 @@
       </td>
     </tr>
     <tr>
-      <th>保存時に拡張子を付与</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_extension.png" height="48" /></th>
+      <th>保存時に拡張子を付与</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_input_extension.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -224,21 +226,29 @@
       </td>
     </tr>
     <tr>
-      <th>ストレージURI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_info_storage_uri.png" height="48" /></th>
+      <th>ストレージURI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_info_storage_uri.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
-      現在の設定値から作成された、アクセス先となるストレージURIを表示します。他のアプリからは、URL以下のデータにアクセス可能となります。
+      現在の設定値から作成された、アクセス先となるストレージURIを表示します。他のアプリからは、この場所がルートとして見えます。
       </td>
     </tr>
     <tr>
-      <th>共有URI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_info_shared_uri.png" height="48" /></th>
+      <th>共有URI</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_info_shared_uri.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
-      現在の設定値から作成された、他のアプリに共有するDocumentProviderのルートURI (content://...) を表示します。他のアプリがこのURIにアクセスすると、ストレージURIにマッピングされます。<br />
+      現在の設定値から作成された、他のアプリに共有するDocumentProviderのルートURI (content://...) を表示します。他のアプリがこのURIにアクセスすると、ストレージURIの内容を返します。<br />
       一度接続情報が作成された後は変更されません。
       </td>
     </tr>
   </tbody>
 </table>
+
+## 動作
+
+| アクション | 動作 |
+|------------|------|
+| 初期表示<br />(<a href="HomeScreen-ja">ホーム画面</a>遷移) | 該当する接続情報を反映して画面を表示します。 |
+| 初期表示<br />(<a href="HostScreen-ja">ホスト検索画面</a>遷移) | 渡された値をホストの初期値に、生成したランダムUUIDをIDの初期値にしてして画面を表示します。 |
+| バックキー | 遷移元の画面に戻ります。 |

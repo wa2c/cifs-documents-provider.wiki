@@ -19,13 +19,13 @@
 <table>
   <thead>
     <tr>
-      <th>項目</th>
+      <th width="20%">項目</th>
       <th>画像</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody align="left">
     <tr>
-      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_back.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -33,7 +33,7 @@
       </td>
     </tr>
     <tr>
-      <th>ソートボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_sort.png" height="48" /></th>
+      <th>ソートボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_sort.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -48,7 +48,7 @@
       </td>
     </tr>
     <tr>
-      <th>リロードボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_reload.png" height="48" /></th>
+      <th>リロードボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_reload.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -57,7 +57,7 @@
       </td>
     </tr>
     <tr>
-      <th>ホスト情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_item.png" height="48" /></th>
+      <th>ホスト情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_item.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -68,7 +68,7 @@
       </td>
     </tr>
     <tr>
-      <th>手動設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_set.png" height="48" /></th>
+      <th>手動設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_set.png" width="360p" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -83,6 +83,6 @@
 
 | アクション | 動作 |
 |------------|------|
-| 初期表示 | ネットワーク内のホストの検索を開始します。 |
+| 初期表示 | ネットワーク内のホストの検索を開始して画面を表示します。 |
 | バックキー | 遷移元の画面に戻ります。 |
 | ホスト検索 | ホスト検索を開始すると、ネットワーク内のホストを検索します。発見したホストを一覧に逐次追加し、ソート設定に従った順序で表示します。 |
