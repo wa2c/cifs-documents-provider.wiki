@@ -9,7 +9,7 @@
 
 ### 画面イメージ
 
-<img src="./images/screen_main_1.png" width="240px" />
+<img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1.png" width="240px" />
 
 ### 画面詳細
 
@@ -22,7 +22,7 @@
   </thead>
   <tbody>
     <tr>
-      <th>シェアボタン</th><th><img src="images/screen_main_1_share.png" height="48" /></th>
+      <th>シェアボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_share.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -31,7 +31,7 @@
       </td>
     </tr>
     <tr>
-      <th>設定ボタン</th><th><img src="images/screen_main_1_settings.png" height="48" /></th>
+      <th>設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_settings.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -39,7 +39,7 @@
       </td>
     </tr>
     <tr>
-      <th>接続情報</th><th><img src="images/screen_main_1_item.png" height="48" /></th>
+      <th>接続情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_item.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -54,7 +54,7 @@
       </td>
     </tr>
     <tr>
-      <th>追加ボタン</th><th><img src="images/screen_main_1_add.png" height="48" /></th>
+      <th>追加ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_main_1_add.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">

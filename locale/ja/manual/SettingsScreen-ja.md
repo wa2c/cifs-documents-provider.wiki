@@ -8,7 +8,7 @@
 
 ### 画面イメージ
 
-<img src="./images/screen_settings_1.png" width="240px" />
+<img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1.png" width="240px" />
 
 ### 画面詳細
 
@@ -21,7 +21,7 @@
   </thead>
   <tbody>
     <tr>
-      <th>バックボタン</th><th><img src="images/screen_settings_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_back.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -29,7 +29,7 @@
       </td>
     </tr>
     <tr>
-      <th>テーマ</th><th><img src="images/screen_settings_1_item_theme.png" height="48" /></th>
+      <th>テーマ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_theme.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -44,22 +44,22 @@
       <dt><strong>ダーク</strong></dt>
       <dd>ダークテーマ固定で表示します。</dd>
       </dl>
-      <p><img src="images/screen_settings_1_dialog_theme.png" width="200" /></p>
+      <p><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_dialog_theme.png" width="200" /></p>
       </td>
     </tr>
     <tr>
-      <th>言語</th><th><img src="images/screen_settings_1_item_language.png" height="48" /></th>
+      <th>言語</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_language.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
       タップすると、言語設定ダイアログを開きます。初期値は端末の言語ですが、未対応言語の場合は"英語"です。<br />
       ダイアログからテーマを選択すると、アプリの表示言語を切り替えます。<br />
       選択項目は、アプリがサポートしている言語になります。
-      <p><img src="images/screen_settings_1_dialog_language.png" width="200" /></p>
+      <p><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_dialog_language.png" width="200" /></p>
       </td>
     </tr>
     <tr>
-      <th>言語開けるファイル上限</th><th><img src="images/screen_settings_1_item_file_open_limit.png" height="48" /></th>
+      <th>言語開けるファイル上限</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_file_open_limit.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -68,7 +68,7 @@
       </td>
     </tr>
     <tr>
-      <th>ファイル利用時に通知を表示</th><th><img src="images/screen_settings_1_item_notification.png" height="48" /></th>
+      <th>ファイル利用時に通知を表示</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_notification.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -77,7 +77,7 @@
       </td>
     </tr>
     <tr>
-      <th>ローカルストレージとして使う</th><th><img src="images/screen_settings_1_item_local_storage.png" height="48" /></th>
+      <th>ローカルストレージとして使う</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_item_local_storage.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -87,7 +87,7 @@
       </td>
     </tr>
     <tr>
-      <th>ライブラリ</th><th><img src="images/screen_settings_1_info_libraries.png" height="48" /></th>
+      <th>ライブラリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_libraries.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -95,7 +95,7 @@
       </td>
     </tr>
     <tr>
-      <th>貢献者</th><th><img src="images/screen_settings_1_info_contributors.png" height="48" /></th>
+      <th>貢献者</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -103,7 +103,7 @@
       </td>
     </tr>
     <tr>
-      <th>アプリ</th><th><img src="images/screen_settings_1_info_contributors.png" height="48" /></th>
+      <th>アプリ</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_settings_1_info_contributors.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">

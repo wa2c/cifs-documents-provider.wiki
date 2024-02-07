@@ -11,7 +11,7 @@
 
 ### 画面イメージ
 
-<img src="./images/screen_host_1.png" width="240px" />
+<img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1.png" width="240px" />
 
 ### 画面詳細
 
@@ -25,7 +25,7 @@
   </thead>
   <tbody>
     <tr>
-      <th>バックボタン</th><th><img src="images/screen_host_1_back.png" height="48" /></th>
+      <th>バックボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_back.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -33,7 +33,7 @@
       </td>
     </tr>
     <tr>
-      <th>ソートボタン</th><th><img src="images/screen_host_1_sort.png" height="48" /></th>
+      <th>ソートボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_sort.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -44,11 +44,11 @@
         <li>IPアドレス順(昇順/降順)</li>
       </ul>
       選択すると、表示中の 一覧をソートします。
-      <p><img src="images/screen_host_1_dialog_sort.png" width="200" /></p>
+      <p><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_dialog_sort.png" width="200" /></p>
       </td>
     </tr>
     <tr>
-      <th>リロードボタン</th><th><img src="images/screen_host_1_reload.png" height="48" /></th>
+      <th>リロードボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_reload.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -57,23 +57,23 @@
       </td>
     </tr>
     <tr>
-      <th>ホスト情報</th><th><img src="images/screen_host_1_item.png" height="48" /></th>
+      <th>ホスト情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_item.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
       ホスト検索結果を、ソート設定に従った順序で一覧表示します。<br />
       項目の1行目はホスト名(不明の場合はIPアドレス)、2行目はIPアドレスを表示します。<br />
-      項目をタップすると、ホスト名またはIPアドレスを選択するダイアログを表示します。選択した値を<a href="EditScreen.md">編集画面</a>に渡して遷移します。ホスト名が不明の場合は、ダイアログを表示せずIPアドレスを渡して戻ります。
-      <p><img src="images/screen_host_1_dialog_select.png" width="200" /></p>
+      項目をタップすると、ホスト名またはIPアドレスを選択するダイアログを表示します。選択した値を<a href="EditScreen-ja">編集画面</a>に渡して遷移します。ホスト名が不明の場合は、ダイアログを表示せずIPアドレスを渡して戻ります。
+      <p><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_dialog_select.png" width="200" /></p>
       </td>
     </tr>
     <tr>
-      <th>手動設定ボタン</th><th><img src="images/screen_host_1_set.png" height="48" /></th>
+      <th>手動設定ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_host_1_set.png" height="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
-      タップすると、初期値を設定せず<a href="EditScreen.md">編集画面</a>に遷移します。<br />
-      <a href="EditScreen.md">編集画面</a>から遷移した場合は非表示となります。
+      タップすると、初期値を設定せず<a href="EditScreen-ja">編集画面</a>に遷移します。<br />
+      <a href="EditScreen-ja">編集画面</a>から遷移した場合は非表示となります。
       </td>
     </tr>
   </tbody>
