@@ -17,7 +17,7 @@
 <table>
   <thead>
     <tr>
-      <th width="20%">項目</th>
+      <th width="120">項目</th>
       <th>画像</th>
     </tr>
   </thead>
