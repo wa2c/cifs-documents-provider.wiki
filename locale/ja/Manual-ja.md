@@ -59,3 +59,14 @@ CIFS Documents Providerの利用方法について説明します。
 4. 選択後、[ファイル転送画面](SendScreen-ja)が開き、ファイル転送を開始します。
 
 <img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_send_1.png" width="200px" />
+
+## FAQ
+
+<dl>
+<dt>利用アプリからSAFのピッカーに表示されません。</dt>
+<dd>ご利用のアプリが、利用可能なDocumentsProvidedrをローカルストレージに限定しています。<a href="SettingsScreen-ja">設定画面</a>で、「ローカルストレージとして使う」を有効にしてください。ただし、正しく動作しない可能性があります。</dd>
+<dt>長時間のファイルを利用していると、突然ファイルにアクセス出来なくなります。</dt>
+<dd>CIFS Documents Providerのアプリが強制終了されると、DocumentsProviderも終了します。<a href="SettingsScreen-ja">設定画面</a>で、「ファイル利用時に通知を表示」を有効にすると、強制終了を防ぐことができます。</dd>
+<dt>データの保存先に指定するとアプリがクラッシュします。</dt>
+<dd>動的なストリームデータの保存先に指定すると、アプリがクラッシュします。原因を調査中です。</dd>
+</dl>
