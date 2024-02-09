@@ -16,7 +16,7 @@
 <table>
   <thead>
     <tr>
-      <th width=”120”>項目</th>
+      <th width="120">項目</th>
       <th>画像</th>
     </tr>
   </thead>
@@ -240,6 +240,14 @@
       <td colspan="2">
       現在の設定値から作成された、他のアプリに共有するDocumentProviderのルートURI (content://...) を表示します。他のアプリがこのURIにアクセスすると、ストレージURIの内容を返します。<br />
       一度接続情報が作成された後は変更されません。
+      </td>
+    </tr>
+    <tr>
+      <th>保存ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_save_button.png" width="360" /></th>
+    </tr>
+    <tr>
+      <td colspan="2">
+      タップすると、現在の設定を保存して<a href="MainScreen-ja">メイン画面</a>に遷移します。
       </td>
     </tr>
   </tbody>
