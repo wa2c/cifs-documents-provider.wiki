@@ -256,7 +256,7 @@
 ## 動作
 
 <table>
-<tr><th width="100">アクション</th><th>動作</th></tr>
+<tr><th width="120">アクション</th><th>動作</th></tr>
 <tr><th>初期表示<br />(<a href="HomeScreen-ja">ホーム画面</a>遷移)</th><td>該当する接続情報を反映して画面を表示します。</td></tr>
 <tr><th>初期表示<br />(<a href="HostScreen-ja">ホスト検索画面</a>遷移)</th><td>渡された値をホストの初期値に、生成したランダムUUIDをIDの初期値にしてして画面を表示します。</td></tr>
 <tr><th>画面戻り表示</th><td>編集中の接続情報を読込んで画面を表示します。</td></tr>
