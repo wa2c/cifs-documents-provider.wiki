@@ -10,7 +10,7 @@
 
 ### 画面イメージ
 
-<img src="screen_send_1.png" width="240px" />
+<img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_send_1.png" width="240px" />
 
 ### 画面詳細
 
@@ -23,7 +23,7 @@
   </thead>
   <tbody align="left">
     <tr>
-      <th>閉じるボタン</th><th><img src="screen_send_1_close.png" width="48" /></th>
+      <th>閉じるボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_send_1_close.png" width="48" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -32,7 +32,7 @@
       </td>
     </tr>
     <tr>
-      <th>転送情報</th><th><img src="screen_send_1_item.png" width="360" /></th>
+      <th>転送情報</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_send_1_item.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -70,7 +70,7 @@
       </td>
     </tr>
     <tr>
-      <th>キャンセルボタン</th><th><img src="screen_send_1_cancel.png" width="360p" /></th>
+      <th>キャンセルボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_send_1_cancel.png" width="360p" /></th>
     </tr>
     <tr>
       <td colspan="2">
