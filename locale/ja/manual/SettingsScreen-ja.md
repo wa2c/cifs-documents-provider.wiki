@@ -116,7 +116,7 @@
 ## 動作
 
 <table>
-<tr><th width="100">アクション</th><th>動作</th></tr>
+<tr><th width="120">アクション</th><th>動作</th></tr>
 <tr><th>初期表示</th><td>現在の設定値を反映して画面を表示します。</td></tr>
 <tr><th>バックキー</th><td>遷移元の画面に戻ります。</td></tr>
 </table>

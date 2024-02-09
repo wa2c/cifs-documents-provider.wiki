@@ -243,7 +243,7 @@
       </td>
     </tr>
     <tr>
-      <th>保存ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_save_button.png" width="360" /></th>
+      <th>保存ボタン</th><th><img src="https://github.com/wa2c/cifs-documents-provider/wiki/images/manual/screen_edit_1_save.png" width="360" /></th>
     </tr>
     <tr>
       <td colspan="2">
@@ -254,13 +254,6 @@
 </table>
 
 ## 動作
-
-| アクション | 動作 |
-|------------|------|
-| 初期表示<br />(<a href="HomeScreen-ja">ホーム画面</a>遷移) | 該当する接続情報を反映して画面を表示します。 |
-| 初期表示<br />(<a href="HostScreen-ja">ホスト検索画面</a>遷移) | 渡された値をホストの初期値に、生成したランダムUUIDをIDの初期値にしてして画面を表示します。 |
-| バックキー | 遷移元の画面に戻ります。 |
-
 
 <table>
 <tr><th width="100">アクション</th><th>動作</th></tr>
