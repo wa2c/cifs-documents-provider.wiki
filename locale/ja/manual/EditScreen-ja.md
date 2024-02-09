@@ -247,7 +247,7 @@
     </tr>
     <tr>
       <td colspan="2">
-      タップすると、現在の設定を保存して<a href="MainScreen-ja">メイン画面</a>に遷移します。
+      タップすると、現在の設定を保存して<a href="HomeScreen-ja">ホーム画面</a>に遷移します。
       </td>
     </tr>
   </tbody>
