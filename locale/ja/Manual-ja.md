@@ -69,4 +69,6 @@ CIFS Documents Providerの利用方法について説明します。
 <dd>CIFS Documents Providerのアプリが強制終了されると、DocumentsProviderも終了します。<a href="SettingsScreen-ja">設定画面</a>で、「ファイル利用時に通知を表示」を有効にすると、強制終了を防ぐことができます。</dd>
 <dt>データの保存先に指定するとアプリがクラッシュします。</dt>
 <dd>動的なストリームデータの保存先に指定すると、アプリがクラッシュします。原因を調査中です。</dd>
+<dt>対応言語を追加・修正したい。</dt>
+<dd><a href="https://docs.google.com/spreadsheets/d/1y71DyM31liwjcAUuPIk3CuIqxJD2l9Y2Q-YZ0I0XE_E/edit#gid=0">CIFS Docuemtns Provider Translation Seet</a>に、言語を追加してテキストを記述した上で、開発者まで連絡ください(テキストは全て埋めてください)。操作が分からない場合は、Excelシートなどを直接開発者に送付頂いても構いません。</dd>
 </dl>
